@@ -54,7 +54,7 @@ end
 
 gem "rspec-rails", "~> 8.0", groups: [:development, :test]
 
-gem "cucumber-rails", "~> 4.1", groups: [:development, :test]
+gem "cucumber-rails", "~> 4.2", groups: [:development, :test]
 
 gem "simplecov", "~> 1.3", group: :test
 
